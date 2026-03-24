@@ -1,4 +1,4 @@
-# Simulado ENEM Platform
+# Enem Miner
 
 Uma plataforma moderna, ágil e robusta para simular cadernos de prova do Exame Nacional do Ensino Médio (ENEM). O software consome dados estruturados (JSON) e imagens geradas a partir das provas em PDF e fornece um ambiente responsivo e inteligente para prática.
 
