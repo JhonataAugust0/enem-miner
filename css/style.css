@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 10px;
+}
+
+.option-label:hover {
+    background-color: #f8fafc;
+}
+
+input[type="radio"]:checked+.option-content {
+    border-color: #2563eb;
+    background-color: #eff6ff;
+}
+
+#sidebar-overlay {
+    transition: opacity 0.3s ease;
+}
+
+aside {
+    transition: transform 0.3s ease;
+}
+
+@media print {
+    body {
+        height: auto;
+        overflow: visible;
+    }
+    body > *:not(#results-overlay) {
+        display: none !important;
+    }
+    #results-overlay {
+        position: relative !important;
+        display: block !important;
+        height: auto !important;
+        max-height: none !important;
+        overflow: visible !important;
+        background: white !important;
+        padding: 0 !important;
+    }
+    #results-overlay > div {
+        height: auto !important;
+        max-height: none !important;
+        overflow: visible !important;
+        box-shadow: none !important;
+        border: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+    .custom-scrollbar, .overflow-y-auto, .overflow-x-auto, .flex-1 {
+        height: auto !important;
+        max-height: none !important;
+        overflow: visible !important;
+        display: block !important;
+    }
+    .print-hide {
+        display: none !important;
+    }
+    nav, aside, main {
+        display: none !important;
+    }
+}
